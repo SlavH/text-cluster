@@ -1,0 +1,12 @@
+[project]
+name = "text-cluster"
+version = "1.0.0"
+description = "Cluster text documents using TF-IDF + K-means (stdlib-only, zero ML deps)"
+requires-python = ">=3.12"
+
+[build-system]
+requires = ["setuptools>=75"]
+build-backend = "setuptools.build_meta"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
